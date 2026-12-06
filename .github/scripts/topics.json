@@ -1,0 +1,149 @@
+{
+  "difficulty_goals": {
+    "Easy": 150,
+    "Medium": 250,
+    "Hard": 50
+  },
+  "topics": [
+    {
+      "folder": "basics",
+      "name": "Basics",
+      "emoji": "🌱",
+      "total": 38,
+      "color": "#22c55e"
+    },
+    {
+      "folder": "sorting",
+      "name": "Sorting",
+      "emoji": "🔀",
+      "total": 7,
+      "color": "#06b6d4"
+    },
+    {
+      "folder": "arrays",
+      "name": "Arrays",
+      "emoji": "📚",
+      "total": 39,
+      "color": "#3b82f6"
+    },
+    {
+      "folder": "hashing",
+      "name": "Hashing",
+      "emoji": "#️⃣",
+      "total": 3,
+      "color": "#8b5cf6"
+    },
+    {
+      "folder": "binary_search",
+      "name": "Binary Search",
+      "emoji": "🔍",
+      "total": 30,
+      "color": "#ec4899"
+    },
+    {
+      "folder": "strings",
+      "name": "Strings",
+      "emoji": "🔤",
+      "total": 13,
+      "color": "#f59e0b"
+    },
+    {
+      "folder": "recursion",
+      "name": "Recursion",
+      "emoji": "🔁",
+      "total": 21,
+      "color": "#14b8a6"
+    },
+    {
+      "folder": "linked_list",
+      "name": "Linked List",
+      "emoji": "🔗",
+      "total": 18,
+      "color": "#f97316"
+    },
+    {
+      "folder": "bit_manipulation",
+      "name": "Bit Manipulation",
+      "emoji": "⚙️",
+      "total": 10,
+      "color": "#64748b"
+    },
+    {
+      "folder": "greedy",
+      "name": "Greedy",
+      "emoji": "💰",
+      "total": 13,
+      "color": "#eab308"
+    },
+    {
+      "folder": "sliding_window",
+      "name": "Sliding Window",
+      "emoji": "🪟",
+      "total": 11,
+      "color": "#0ea5e9"
+    },
+    {
+      "folder": "stack_queue",
+      "name": "Stack / Queue",
+      "emoji": "🥞",
+      "total": 15,
+      "color": "#d946ef"
+    },
+    {
+      "folder": "binary_trees",
+      "name": "Binary Trees",
+      "emoji": "🌳",
+      "total": 27,
+      "color": "#16a34a"
+    },
+    {
+      "folder": "bst",
+      "name": "BST",
+      "emoji": "🌲",
+      "total": 14,
+      "color": "#65a30d"
+    },
+    {
+      "folder": "heaps",
+      "name": "Heaps",
+      "emoji": "⛰️",
+      "total": 10,
+      "color": "#dc2626"
+    },
+    {
+      "folder": "graphs",
+      "name": "Graphs",
+      "emoji": "🕸️",
+      "total": 50,
+      "color": "#6366f1"
+    },
+    {
+      "folder": "dp",
+      "name": "Dynamic Programming",
+      "emoji": "🧮",
+      "total": 49,
+      "color": "#e11d48"
+    },
+    {
+      "folder": "tries",
+      "name": "Tries",
+      "emoji": "🔡",
+      "total": 6,
+      "color": "#a855f7"
+    },
+    {
+      "folder": "advanced_strings",
+      "name": "Strings (Advanced)",
+      "emoji": "🧵",
+      "total": 5,
+      "color": "#f43f5e"
+    },
+    {
+      "folder": "maths",
+      "name": "Maths",
+      "emoji": "➗",
+      "total": 14,
+      "color": "#10b981"
+    }
+  ]
+}

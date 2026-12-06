@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="160" viewBox="0 0 940 160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#050507"/><stop offset="0.7" stop-color="#0c0508"/><stop offset="1" stop-color="#220610"/></linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path d="M0,0 H918 L940,22 V160 H22 L0,138 Z" fill="url(#bg)" stroke="#331019"/>
+<path d="M0,0 H150 L138,6 H0 Z" fill="#ff1a3c" filter="url(#glow)"/>
+<text x="38" y="58" font-size="11" letter-spacing="4" fill="#ff1a3c">DATA STRUCTURES &amp; ALGORITHMS</text>
+<text x="38" y="102" font-size="38" font-weight="700" letter-spacing="2" fill="#f6eaec">LEETCODE <tspan fill="#ff1a3c">SOLUTIONS</tspan></text>
+<text x="38" y="132" font-size="12" letter-spacing="1.2" fill="#8c7f84">JAVA  //  STRIVER'S A2Z  //  LEETCODE  //  TOPIC BY TOPIC</text>
+<text x="892" y="102" text-anchor="end" font-size="64" font-weight="700" fill="#ff1a3c" filter="url(#glow)">&lt;/&gt;</text>
+</svg>

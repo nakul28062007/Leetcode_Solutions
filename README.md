@@ -1,98 +1,57 @@
-![Java](https://img.shields.io/badge/Language-Java-orange)
-![DSA](https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-blue)
-![LeetCode](https://img.shields.io/badge/Platform-LeetCode-yellow)
-![Status](https://img.shields.io/badge/Progress-Active-brightgreen)
-# 🧩 LeetCode Solutions
+<p align="center"><img src="assets/hero.svg" alt="LeetCode Solutions"></p>
 
-Welcome to my **LeetCode Solutions Repository** 🚀
-This repo tracks my journey in **Data Structures & Algorithms** and coding interview preparation.
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Java-ff1a3c?style=flat-square&labelColor=08080b">
+  <img src="https://img.shields.io/badge/Focus-DSA-8c7f84?style=flat-square&labelColor=08080b">
+  <img src="https://img.shields.io/badge/Platform-LeetCode-ff1a3c?style=flat-square&labelColor=08080b">
+  <img src="https://img.shields.io/badge/Status-Active-8c7f84?style=flat-square&labelColor=08080b">
+</p>
 
----
+<!-- DASHBOARD:START -->
+<p align="center"><img src="assets/section_progress.svg" alt="Progress"></p>
 
-## 📊 Progress Tracker
-|Solved |
-|--------|
-| Easy: 50
-| Medium: 3
-| Hard: 0
-| Total: 53
+<p align="center"><img src="assets/banner.svg" alt="Overall progress"></p>
 
----
+<p align="center"><img src="assets/section_topics.svg" alt="Topics"></p>
 
-## 🗂️ Folder Structure
+<table align="center">
+<tr><td align="center"><a href="src/basics"><img src="assets/topic_basics.svg" alt="Basics"></a></td><td align="center"><a href="src/sorting"><img src="assets/topic_sorting.svg" alt="Sorting"></a></td><td align="center"><a href="src/arrays"><img src="assets/topic_arrays.svg" alt="Arrays"></a></td><td align="center"><a href="src/hashing"><img src="assets/topic_hashing.svg" alt="Hashing"></a></td></tr>
+<tr><td align="center"><a href="src/binary_search"><img src="assets/topic_binary_search.svg" alt="Binary Search"></a></td><td align="center"><a href="src/strings"><img src="assets/topic_strings.svg" alt="Strings"></a></td><td align="center"><a href="src/recursion"><img src="assets/topic_recursion.svg" alt="Recursion"></a></td><td align="center"><a href="src/linked_list"><img src="assets/topic_linked_list.svg" alt="Linked List"></a></td></tr>
+<tr><td align="center"><a href="src/bit_manipulation"><img src="assets/topic_bit_manipulation.svg" alt="Bit Manipulation"></a></td><td align="center"><a href="src/greedy"><img src="assets/topic_greedy.svg" alt="Greedy"></a></td><td align="center"><a href="src/sliding_window"><img src="assets/topic_sliding_window.svg" alt="Sliding Window"></a></td><td align="center"><a href="src/stack_queue"><img src="assets/topic_stack_queue.svg" alt="Stack / Queue"></a></td></tr>
+<tr><td align="center"><a href="src/binary_trees"><img src="assets/topic_binary_trees.svg" alt="Binary Trees"></a></td><td align="center"><a href="src/bst"><img src="assets/topic_bst.svg" alt="BST"></a></td><td align="center"><a href="src/heaps"><img src="assets/topic_heaps.svg" alt="Heaps"></a></td><td align="center"><a href="src/graphs"><img src="assets/topic_graphs.svg" alt="Graphs"></a></td></tr>
+<tr><td align="center"><a href="src/dp"><img src="assets/topic_dp.svg" alt="Dynamic Programming"></a></td><td align="center"><a href="src/tries"><img src="assets/topic_tries.svg" alt="Tries"></a></td><td align="center"><a href="src/advanced_strings"><img src="assets/topic_advanced_strings.svg" alt="Strings (Advanced)"></a></td><td align="center"><a href="src/maths"><img src="assets/topic_maths.svg" alt="Maths"></a></td></tr>
+</table>
 
-```
-Leetcode_Solutions/
-│
-├── easy/
-├── medium/
-├── hard/
-```
+<p align="center"><img src="assets/section_difficulty.svg" alt="Difficulty"></p>
 
-> Each folder contains solutions categorized by difficulty.
+<table align="center">
+<tr><td align="center"><img src="assets/diff_easy.svg" alt="Easy"></td><td align="center"><img src="assets/diff_medium.svg" alt="Medium"></td><td align="center"><img src="assets/diff_hard.svg" alt="Hard"></td></tr>
+</table>
+<!-- DASHBOARD:END -->
 
----
+<p align="center"><img src="assets/divider.svg" alt=""></p>
 
-## 🧠 Naming Convention
-
-All files follow a consistent format:
+<details>
+<summary><b>Folder structure</b></summary>
 
 ```
-LC<Number>_<ProblemName>.java
+src/
+├── basics/
+├── sorting/
+├── arrays/
+├── hashing/
+├── binary_search/
+└── ...          (one folder per topic)
 ```
+Each solution starts with `// Difficulty: Easy | Medium | Hard`. Files are named `LC<number>_Name.java` (LeetCode) or `ST_Name.java` (Striver). The GitHub Action reads these to build the dashboard.
+</details>
 
-### Example:
+<details>
+<summary><b>Workflow</b></summary>
 
-* `LC1_TwoSum.java`
-* `LC70_ClimbingStairs.java`
-* `LC21_MergeTwoLists.java`
+1. Add the solution in the right topic folder with the difficulty tag
+2. Commit and push to `main`
+3. The Action refreshes the cards above automatically
+</details>
 
----
-
-## 💡 Languages Used
-
-* Java ☕
-
----
-
-## 🧠 Topics Covered
-
-* Arrays & Strings
-* Linked Lists
-* Recursion & Backtracking
-* Dynamic Programming
-* Trees & Graphs
-* Sorting & Searching
-* Stack, Queue, HashMap
-
----
-
-## ⚙️ Approach
-
-Each solution focuses on:
-
-* Clean and readable code
-* Optimized logic
-* Understanding core concepts
-
----
-
-## 🎯 Goals
-
-* Strengthen problem-solving skills
-* Prepare for coding interviews
-* Maintain consistency in daily practice
-
----
-
-## 🚀 Workflow
-
-For every solved problem:
-
-1. Add solution file to appropriate folder
-2. Commit with clear message
-3. Push to GitHub
-
----
-
-⭐ If you find this useful, feel free to star the repo!
+<p align="center"><sub>If you find this useful, feel free to star the repo.</sub></p>
