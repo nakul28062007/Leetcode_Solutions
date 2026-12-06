@@ -95,11 +95,4 @@ For every solved problem:
 
 ---
 
-## 📬 Contact
-
-📧 **[nt5493@srmist.edu.in](mailto:nt5493@srmist.edu.in)**<br>
-💻 https://github.com/nakul28062007
-
----
-
 ⭐ If you find this useful, feel free to star the repo!
