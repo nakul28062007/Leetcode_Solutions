@@ -1,3 +1,5 @@
+// Difficulty: Medium
+
 package arrays;
 
 public class LC75_SortColors {
