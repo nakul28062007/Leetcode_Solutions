@@ -1,4 +1,5 @@
 // Difficulty: Medium
+// Striver: yes
 package arrays;
 
 import java.util.HashMap;
