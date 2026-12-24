@@ -1,3 +1,5 @@
+// Difficulty: Medium
+
 package arrays;
 
 public class LC2149_RearrayElementsBySign {
