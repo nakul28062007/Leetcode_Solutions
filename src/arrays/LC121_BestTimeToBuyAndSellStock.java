@@ -5,28 +5,22 @@ package arrays;
 public class LC121_BestTimeToBuyAndSellStock {
     static class Solution {
         public int maxProfit(int[] prices) {
-            int p1=0,p2=1,max=0,diff;
-            for(p1=0 ; p1<prices.length;){
-                if(p2>prices.length-1){
-                    break;
+            int buy_price = prices[0], current_profit =0, max_profit = current_profit;
+            for(int i=1; i<prices.length; i++){
+                if(prices[i]>buy_price){
+                    current_profit = prices[i]-buy_price;
+                    max_profit = Math.max(current_profit,max_profit);
                 }
-                else if(prices[p1]==prices[p2]){p2++;}
-                else if(prices[p2]<prices[p1]){
-                    p1=p2;
-                    p2++;
-                }
-                else if (prices[p2]>prices[p1]) {
-                    diff=prices[p2]-prices[p1];
-                    if(diff>max){max=diff;}
-                    p2++;
+                else if(prices[i] < buy_price){
+                    buy_price = prices[i];
                 }
             }
-            return max;
+            return max_profit;
         }
 
         static void main() {
             Solution obj = new Solution();
-            int[] arr = {1,1,5};
+            int[] arr = {7,1,5,3,6,4};
             int ans = obj.maxProfit(arr);
             System.out.println(ans);
         }
