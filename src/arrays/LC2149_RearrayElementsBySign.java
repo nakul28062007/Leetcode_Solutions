@@ -5,32 +5,19 @@ package arrays;
 public class LC2149_RearrayElementsBySign {
     class Solution {
         public int[] rearrangeArray(int[] nums) {
-            int[] arr1 = new int[nums.length/2];
-            int p1=0;
-            int[] arr2 = new int[nums.length/2];
-            int p2 =0;
+            int pos = 0, neg  = 1;
+            int[] result = new int[nums.length];
             for(int i=0; i<nums.length; i++){
-                if(nums[i]>=0 && p1<arr1.length){
-                    arr1[p1] = nums[i];
-                    p1++;
+                if(nums[i]>=0 && pos<result.length){
+                    result[pos] = nums[i];
+                    pos=pos+2;
                 }
-                else if(nums[i]<0 && p2<arr2.length){
-                    arr2[p2]=nums[i];
-                    p2++;
+                else if(nums[i]<0 && neg<result.length){
+                    result[neg] = nums[i];
+                    neg=neg+2;
                 }
             }
-            p1=p2=0;
-            for(int i=0; i<nums.length; i++){
-                if(i%2==0){
-                    nums[i] = arr1[p1];
-                    p1++;
-                }
-                else{
-                    nums[i] = arr2[p2];
-                    p2++;
-                }
-            }
-            return nums;
+            return result;
         }
     }
     void main(){
