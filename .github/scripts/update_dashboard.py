@@ -6,7 +6,7 @@ Real mode : counts unique problems in src/<topic>/**/*.java (LC<n>_Name.java / S
             ST file with '// LeetCode: <n>' (or LC file with '// Striver: yes') = one problem on both lists.
 Demo mode : python3 update_dashboard.py --demo   (fake numbers, for previewing the design)
 """
-import colorsys, json, re, sys
+import colorsys, hashlib, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -211,6 +211,11 @@ def divider(w=W, h=8):
 <path d="M{w//2-18},0 h36 l-6,8 h-24 z" fill="{ACCENT}"/></svg>'''
 
 
+def img_src(name):
+    h = hashlib.sha1((ASSETS / name).read_bytes()).hexdigest()[:8]
+    return f"assets/{name}?v={h}"
+
+
 def build(demo=False):
     per, diff, kinds = (DEMO_TOPIC, DEMO_DIFF, DEMO_KINDS) if demo else scan()
     ASSETS.mkdir(exist_ok=True)
@@ -233,14 +238,16 @@ def build(demo=False):
     (ASSETS / "section_difficulty.svg").write_text(section("DIFFICULTY"), encoding="utf-8")
 
     cols = 4
-    cells = [f'<td align="center"><a href="src/{t["folder"]}"><img src="assets/topic_{t["folder"]}.svg" alt="{t["name"]}"></a></td>'
-             for t in CFG["topics"]]
+    cells = []
+    for t in CFG["topics"]:
+        src = img_src(f"topic_{t['folder']}.svg")
+        cells.append(f'<td align="center"><a href="src/{t["folder"]}"><img src="{src}" alt="{t["name"]}"></a></td>')
     rows = ["<tr>" + "".join(cells[i:i+cols]) + "</tr>" for i in range(0, len(cells), cols)]
     drow = "<tr>" + "".join(
-        f'<td align="center"><img src="assets/diff_{k.lower()}.svg" alt="{k}"></td>' for k in DIFF) + "</tr>"
+        f'<td align="center"><img src="{img_src("diff_" + k.lower() + ".svg")}" alt="{k}"></td>' for k in DIFF) + "</tr>"
     return "\n".join([
         '<p align="center"><img src="assets/section_progress.svg" alt="Progress"></p>', "",
-        '<p align="center"><img src="assets/banner.svg" alt="Overall progress"></p>', "",
+        f'<p align="center"><img src="{img_src("banner.svg")}" alt="Overall progress"></p>', "",
         '<p align="center"><img src="assets/section_topics.svg" alt="Topics"></p>', "",
         '<table align="center">', *rows, "</table>", "",
         '<p align="center"><img src="assets/section_difficulty.svg" alt="Difficulty"></p>', "",
